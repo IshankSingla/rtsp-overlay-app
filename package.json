@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2",
+    "react-draggable": "^4.5.0",
+    "react-resizable": "^3.1.3"
+  }
+}
